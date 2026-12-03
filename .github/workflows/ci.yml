@@ -12,6 +12,9 @@ jobs:
   build-and-test:
     name: Lint, Test & Build
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: CloudTask
 
     steps:
       - name: Checkout repository
